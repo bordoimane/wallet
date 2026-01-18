@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transfert</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input {
+      padding: 5px;
+      width: 200px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Effectuer un transfert</h2>
+
+  <label for="numCompte">Numéro du compte :</label>
+  <input type="text" id="numCompte" placeholder="Ex: C1001">
+
+  <label for="amount">Montant :</label>
+  <input type="number" id="amount" placeholder="Ex: 500">
+
+  <button id="valider">Valider</button>
+
+  <script type="module" src="../Controller/transferController.js"></script>
+</body>
+</html>

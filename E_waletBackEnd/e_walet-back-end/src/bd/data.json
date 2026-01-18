@@ -1,0 +1,222 @@
+{
+  "users": [
+    {
+      "id": 10,
+      "name": "amine",
+      "email": "amine@gmail.com",
+      "password": "abcd",
+      "account": {
+        "numCompte": "91768733424992",
+        "balance": 248
+      },
+      "transactions": [
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte visa",
+          "type": "retrait",
+          "montant": 1
+        },
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte visa",
+          "type": "retrait",
+          "montant": 11
+        },
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte visa",
+          "type": "retrait",
+          "montant": 13
+        },
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte mastercard",
+          "type": "retrait",
+          "montant": 11
+        },
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte visa",
+          "type": "retrait",
+          "montant": 11
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 1
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 11
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 12
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 12
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 12
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert vers youssef",
+          "type": "retrait",
+          "montant": 26
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert vers youssef",
+          "type": "retrait",
+          "montant": 12
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert vers youssef",
+          "type": "retrait",
+          "montant": 12
+        },
+        {
+          "date": "17/01/2026",
+          "description": "Paiement reçu de samir",
+          "type": "dépôt",
+          "montant": 50
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Achat café",
+          "type": "retrait",
+          "montant": 5
+        }
+      ],
+      "cartes": [
+        {
+          "type": "visa",
+          "numero": "4111 2222 3333 4444",
+          "solde": 16
+        },
+        {
+          "type": "mastercard",
+          "numero": "5234 1234 5678 9012",
+          "solde": 139
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "sara",
+      "email": "sara@gmail.com",
+      "password": "pass123",
+      "account": {
+        "numCompte": "91768733424993",
+        "balance": 486.5
+      },
+      "transactions": [
+        {
+          "date": "18/01/2026",
+          "description": "payer depuis carte visa",
+          "type": "retrait",
+          "montant": 12.9
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert vers youssef",
+          "type": "retrait",
+          "montant": 26
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Recharge depuis carte visa",
+          "type": "dépôt",
+          "montant": 12.5
+        },
+        {
+          "date": "16/01/2026",
+          "description": "Transfert envoyé à amine",
+          "type": "retrait",
+          "montant": 100
+        },
+        {
+          "date": "17/01/2026",
+          "description": "Recharge solde",
+          "type": "dépôt",
+          "montant": 200
+        }
+      ],
+      "cartes": [
+        {
+          "type": "visa",
+          "numero": "4000 1234 5678 9010",
+          "solde": 274.6
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "youssef",
+      "email": "youssef@gmail.com",
+      "password": "xyz789",
+      "account": {
+        "numCompte": "91768733424994",
+        "balance": 876
+      },
+      "transactions": [
+        {
+          "date": "18/01/2026",
+          "description": "Transfert reçu de sara",
+          "type": "dépôt",
+          "montant": 26
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert reçu de amine",
+          "type": "dépôt",
+          "montant": 26
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert reçu de amine",
+          "type": "dépôt",
+          "montant": 12
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert reçu de amine",
+          "type": "dépôt",
+          "montant": 12
+        },
+        {
+          "date": "15/01/2026",
+          "description": "Achat en ligne",
+          "type": "retrait",
+          "montant": 120
+        },
+        {
+          "date": "18/01/2026",
+          "description": "Transfert reçu de sara",
+          "type": "dépôt",
+          "montant": 150
+        }
+      ],
+      "cartes": [
+        {
+          "type": "mastercard",
+          "numero": "5500 9876 5432 1012",
+          "solde": 400
+        }
+      ]
+    }
+  ]
+}

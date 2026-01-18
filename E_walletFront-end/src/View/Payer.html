@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Payer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f6fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      width: 320px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: #003580;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    #payer {
+      background: #003580;
+      color: white;
+    }
+
+    #annuler {
+      background: #ccc;
+    }
+
+    #payer:hover {
+      background: #0050b3;
+    }
+
+    #annuler:hover {
+      background: #b3b3b3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>Payer</h2>
+    <!-- Bouton pour choisir une carte -->
+     <h3>Choisissez une carte pour votre paiment</h3>
+     <select id="choix" required>
+      <option value="">Choisissez une carte</option>
+      <option value="visa">Carte Visa</option>
+      <option value="mastercard">Carte Mastercard</option>
+     </select>
+   
+ <div id="cartes-container" style="display: none; margin-top: 15px;">
+  <h4>information sur votre carte :</h4>
+  <div class="carte">
+    <p><strong id="type">Type :</strong> </p>
+    <p><strong, id="numero">Numéro :</strong> </p>
+    <p><strong id="solde">Solde :</strong> </p>
+  </div>
+  
+
+    <br>
+</div>
+<br><br>
+    <input 
+      type="number" 
+      id="amount" 
+      placeholder="Montant à payer"
+      min="1"
+    >
+
+    <div class="buttons">
+      <button type="button" id="payer">Payer</button>
+      <button type="button" id="annuler" onclick="window.location.href='../View/dashboard.html'">Annuler</button>
+    </div>
+  </div>
+
+  <!-- Controller -->
+  <script type="module" src="../Controller/PayerContoroller.js"></script>
+</body>
+</html>

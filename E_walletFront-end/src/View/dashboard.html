@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord E-Wallet</title>
+  <link rel="stylesheet" href="../CSS/dashboard.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="../assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="active"><a href="#">Tableau de bord</a></li>
+      <li><a href="#">Transactions</a></li>
+      <li><a href="#">Envoyer</a></li>
+<li><a href="profile.html">Profil</a></li>
+      <li><a href="index.html">Se déconnecter</a></li>
+    </ul>
+  </aside>
+
+  <!-- Contenu principal -->
+  <main class="main-content">
+    <header class="topbar">
+      <h1 id="welcome_message"> </h1>
+      <span id="date" class="topbar-date"> </span>
+    </header>
+
+    <!-- Cartes du dashboard -->
+    <section class="dashboard-cards">
+      <div class="card balance-card">
+        <h3>Solde total</h3>
+        <h1 id="balance"> </h1>
+        <!-- Actions -->
+  <div class="card-actions">
+  <button id="transferer" onclick="window.location.href='Transfert.html'">Transférer</button>
+  <button id="recharger" onclick="window.location.href='Recharger.html'">Recharger</button>
+  <button id="payer" onclick="window.location.href='Payer.html'">Payer</button>
+  </div>
+</div>
+
+      <div class="card stats-card">
+        <h3>Transactions récentes</h3>
+        <table id ="transactions" class="transactions-table">
+          <thead>
+            <form action="">
+            <select id="type" placeholder="toute">toutes
+            <option  value="toutes" id="toutes">toutes</option>
+            <option  value="crediter" id="crediter">crediter</option>
+            <option  value="debuter" id="debuter">debuter</option>
+            </select>
+            </form>
+        <tr>
+         <th>Date</th>
+         <th>Description</th>
+         <th>Type</th>
+         <th>Montant</th>
+      </tr>
+     </thead>
+      <tbody>
+    <!-- Les transactions seront injectées ici -->
+  </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="../Controller/dashboard.js"></script>
+  
+</body>
+</html>

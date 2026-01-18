@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recharger</title>
+  <style>
+    <style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  form {
+    background: #ffffff;
+    padding: 25px 30px;
+    width: 380px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  h3, h4 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+  }
+
+  label {
+    font-weight: bold;
+    color: #555;
+  }
+
+  input[type="number"],
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: #007bff;
+  }
+
+  #cartes-container {
+    background-color: #f9fafb;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+  }
+
+  .carte p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #444;
+  }
+
+  #carte-selectionnee {
+    color: #007bff;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  #confirmer-recharge {
+    background-color: #28a745;
+    color: white;
+  }
+
+  #confirmer-recharge:hover {
+    background-color: #218838;
+  }
+
+  #cancel-recharge {
+    background-color: #dc3545;
+    color: white;
+  }
+
+  #cancel-recharge:hover {
+    background-color: #c82333;
+  }
+ 
+
+  </style>
+</head>
+<body>
+
+  <form id="form-recharge">
+    <h3>Recharger</h3>
+  
+    <label for="montant-recharge">Montant :</label>
+    <br>
+    <input type="number" id="montant-recharge" min="1" required>
+
+    <br><br>
+
+    <!-- Bouton pour choisir une carte -->
+     <h3>Choisissez une carte</h3>
+     <select id="choix" required>
+      <option value="">Choisissez une carte</option>
+      <option value="visa">Carte Visa</option>
+      <option value="mastercard">Carte Mastercard</option>
+     </select>
+   
+ <div id="cartes-container" style="display: none; margin-top: 15px;">
+  <h4>information sur votre carte :</h4>
+  <div class="carte">
+    <p><strong id="type">Type :</strong> </p>
+    <p><strong, id="numero">Numéro :</strong> </p>
+    <p><strong id="solde">Solde :</strong> </p>
+  </div>
+  
+
+    <br>
+</div>
+<br><br>
+    <button type="button" id="confirmer-recharge">
+      Recharger
+    </button>
+<br><br>
+    <button type="button" id="cancel-recharge"
+      onclick="window.location.href='dashboard.html'">
+      Annuler
+    </button>
+  </form>
+
+   
+
+  <script type="module" src="../Controller/rechargerControlleur.js"></script>
+
+</body>
+</html>
